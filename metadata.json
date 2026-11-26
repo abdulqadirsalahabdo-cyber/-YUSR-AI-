@@ -1,0 +1,6 @@
+{
+  "name": "YUSR AI | يُسْر",
+  "description": "Bilingual Tax Facilitation, Financial & Social Empowerment, and Transparent Public Finance Guidance Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
